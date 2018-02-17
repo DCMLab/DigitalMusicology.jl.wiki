@@ -37,3 +37,5 @@ It remains unclear, whether beats/quarter is:
 * defined by the TimeSignature denominator field
 * defined by the TimeSignature 32nds per beat field.
 On the other hand, the "beat" unit seems to appear nowhere else except in the "32nds per beat" field. What does it mean then? This would, however, also explain why most resources use "beats" interchangeably with "quarters", as beats that are not equal to quarters are useless anyway.
+
+[This page](http://www.deluge.co/?q=midi-tempo-bpm) claims, that the last field in the TimeSignature message means "32nds per quarter", which indicates that there is no "beat" concept in MIDI at all. Instead it is about the relation between "written quarter" and "MIDI clock quarter", so increasing the "(written) 32nds per (clock) quarter" speeds up the playback. I am not sure, whether this should be ignored in general, or considered for the relationship between seconds and notated quarters.
